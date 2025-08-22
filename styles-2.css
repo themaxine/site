@@ -1,0 +1,217 @@
+/* Configurações gerais */
+body {
+    margin: auto;
+    padding: 40px;
+    background-color: #fffdc3;
+    /* color: #4e711e; */
+    color: #000a43;
+;
+    /* background-image: url('R.svg');
+    background-repeat: no-repeat;
+    background-position: calc(100% + 30px) calc(100% + 30px);
+    background-attachment: fixed;
+    background-size: 400px auto; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Cabeçalho */
+header {
+    padding: 0px;
+
+}
+
+.logo {
+    width: 45px; /* Ajuste o tamanho conforme necessário */
+    height: auto; /* Mantém a proporção do logo */
+}
+
+nav a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: #000a43;
+}
+
+/* Estrutura principal */
+main {
+    display: block;
+    position: relative;
+    align-items: center;
+    width: 100%;
+    max-width: 900px;
+}
+
+a {
+    font-size: 18px;
+    font-weight: 300;
+    /* color: #4e711e; */
+    color: black;
+}
+
+/* Conteúdo principal */
+.content, #about, #faq {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: left;
+}
+
+h1 {
+    font-family: "Gowun Batang", serif;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: left;
+}
+
+h2 {
+    font-family: "Gowun Batang", serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-align: left;
+}
+
+.cta {
+    text-decoration: none;
+    font-size: 1rem;
+    font-family: 'Varta', sans-serif;
+    font-weight: 600;
+    /* color: #4e711e; */
+    color: #fff;
+    background-color: #000a43;
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+
+.cta:hover {
+    color: #000a43;
+    background-color: #fff;
+}
+
+::selection {
+    background: #fff;
+    /* color: #4e711e; */
+    color: black;
+}
+
+::-moz-selection {
+    background: #fff;
+    /* color: #4e711e; */
+    color: black;
+}
+
+p {
+    font-size: 1 rem;
+    font-family: 'Varta', sans-serif;
+    font-weight: 100;
+}
+
+b {
+    font-weight: 700;
+}
+
+/* Perguntas e respostas (FAQ) */
+.faq .answer {
+    display: none;
+}
+
+.faq .question {
+    cursor: pointer;
+}
+
+.faq .question::after {
+    content: "+";
+    float: right;
+}
+
+.faq .question.active::after {
+    content: "-";
+}
+
+.question {
+    font-family: "Gowun Batang", serif;
+    padding: 10px 0;
+    font-size: 1rem;
+    font-weight: 600;
+    border-top: #000a43 solid 1px;
+}
+
+.answer {
+    padding: 0 0 20px 0;
+    font-size: 0.9rem;
+    font-family: 'Varta', sans-serif;
+}
+
+#titulo-faq {
+    text-align: center;
+}
+
+/* Estilos para dispositivos menores */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+        line-height: 1.3;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    .logo {
+    width: 30px; /* Ajuste o tamanho conforme necessário */
+    height: auto; /* Mantém a proporção do logo */
+    }
+
+    .content, #about, #faq {
+        padding: 0 10px;
+    }
+
+    .cta {
+        font-size: 1rem;
+        padding: 12px 20px;
+        display: block;
+        text-align: center;
+        margin: 15px auto;
+        width: 100%;
+        max-width: 300px;
+    }
+
+    a {
+        font-size: 1rem;
+    }
+
+    .question, .answer, p {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.4rem;
+        line-height: 1.4;
+    }
+
+    .cta {
+        font-size: 1rem;
+        padding: 14px 22px;
+        width: 100%;
+    }
+
+    p, .answer, .question {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    .logo {
+    width: 30px; /* Ajuste o tamanho conforme necessário */
+    height: auto; /* Mantém a proporção do logo */
+    }
+}
