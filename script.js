@@ -11,6 +11,8 @@ document.querySelectorAll("html a").forEach(link => {
 
         document.querySelectorAll("section").forEach(sec => sec.style.display = "none");
 
+        window.scrollTo(0, 0);
+
         const targetSection = document.querySelector(href);
         if (targetSection) {
             targetSection.style.display = "flex";
