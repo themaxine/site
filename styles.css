@@ -1,5 +1,3 @@
-
-
 body {
     font-family: "Figtree", sans-serif;
     margin: 0;
@@ -200,65 +198,91 @@ p{
 }
 
 @media (max-width: 768px) {
+    /* o site é de "tela cheia" no desktop; no celular precisa rolar */
     body {
-        font-size: 16px;
-        padding: 0 20px;
+        overflow-x: hidden;
+        overflow-y: auto;
     }
 
+    /* menu compacto em linha, dentro do fluxo da página (não cobre o conteúdo) */
     nav {
+        position: sticky;
+        top: 0;
         flex-direction: column;
         align-items: flex-start;
-        gap: 10px;
+        gap: 6px;
+        padding: 10px 20px;
     }
 
-    .menu, .menu2 {
-        flex-direction: column;
-        align-items: flex-start;
+    .menu {
+        flex-wrap: wrap;
+        gap: 4px 18px;
         width: 100%;
     }
 
-    .menu a, .menu2 a {
-        display: block;
-        padding: 10px 0;
+    .menu a {
+        margin-right: 0;
+        padding: 6px 0 2px;
     }
 
-    .centered {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .content {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    .text, .image {
+    .menu2 {
         width: 100%;
-    }
-
-    .image img {
-        max-width: 100%;
-        height: auto;
-    }
-
-    .slider {
-        overflow-x: auto;
-        white-space: nowrap;
-    }
-
-    .slider img {
-        display: inline-block;
-        width: 80%;
-        margin-right: 10px;
-    }
-
-    .highlight {
-        flex-direction: column;
-        align-items: flex-start;
+        border-bottom: 0;
     }
 
     .social-icons {
         display: flex;
         gap: 10px;
+    }
+
+    .social-icons img {
+        margin: 0;
+        height: 18px;
+    }
+
+    .centered {
+        min-height: calc(100vh - 90px);
+        min-height: calc(100dvh - 90px);
+        padding: 30px 20px;
+    }
+
+    /* seções empilhadas, altura pelo conteúdo */
+    .content {
+        flex-direction: column;
+        height: auto;
+        min-height: 0;
+    }
+
+    .text {
+        width: 100%;
+        padding: 40px 20px;
+    }
+
+    .image {
+        width: 100%;
+        margin-top: 0;
+    }
+
+    .image img {
+        height: auto;
+        max-height: 70vh;
+        max-width: 100%;
+    }
+
+    /* slider: mantém o efeito de fade, com altura própria */
+    .slider {
+        height: 70vw;
+        max-height: 60vh;
+    }
+
+    .slider img {
+        height: 100%;
+        max-height: none;
+        width: 100%;
+    }
+
+    .highlight {
+        flex-direction: column;
+        align-items: flex-start;
     }
 }
